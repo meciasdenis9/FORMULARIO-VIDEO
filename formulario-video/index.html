@@ -1,0 +1,49 @@
+
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario con Video</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+    <video autoplay muted loop class="video-fondo">
+        <source src="video/fondo.mp4" type="video/mp4">
+    </video>
+
+    
+    <div class="contenedor">
+        <form class="formulario">
+
+            <h1>Formulario de Dennis</h1>
+
+            <div class="grupo">
+                <label>Nombre</label>
+                <input type="text" placeholder="Ingresa tu nombre" required>
+            </div>
+
+            <div class="grupo">
+                <label>Teléfono</label>
+                <input type="number" placeholder="Tu número">
+            </div>
+
+            <div class="grupo">
+                <label>Correo</label>
+                <input type="email" placeholder="ejemplo@gmail.com" required>
+            </div>
+
+            <div class="grupo">
+                <label>Mensaje</label>
+                <textarea rows="4" placeholder="Escribe algo..."></textarea>
+            </div>
+
+            <button type="submit">Enviar</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
